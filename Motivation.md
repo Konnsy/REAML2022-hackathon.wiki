@@ -1,0 +1,5 @@
+# Motivation
+
+Detecting nanometer-sized particles like viruses in samples is an opportunity to quickly identify the spread of infections and thus enabling measures to quickly counteract. In this scenario, we rely on the PAMONO sensor as a basis for the visualization of nanoparticles in liquid samples. Viewing the images in Figure 1, the potential of machine learning approaches becomes clear. By analyzing the characteristic shapes of particle signals and the distinction from dynamically changing disturbances. At the same time, the fact that the disturbance characteristics change with each recording, in combination with a low availability of training data, makes it difficult to train learning approaches and requires a special focus.
+
+![Figure 1](https://tu-dortmund.sciebo.de/s/9WgEtxSaUORwqva)
