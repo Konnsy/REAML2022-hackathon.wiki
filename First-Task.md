@@ -15,7 +15,7 @@ You receive a dataset of already preprocessed images for training and another on
 Feel free to augment the training data or change the training code as only your trained model and the corresponding code will be scored. Your starting point should be the network model located in "classifier.py".
 
 Further explanation and visualization of the data recording process:
-*  [Animation of the PAMONO Sensor recording particle images](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
+* [Animation of the PAMONO Sensor recording particle images](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
 * [Presentation (PDF) of the data characteristics](https://tu-dortmund.sciebo.de/s/70avZ47eY8PaHGI)
 
 
