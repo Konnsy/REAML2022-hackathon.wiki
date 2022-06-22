@@ -5,14 +5,13 @@ In this task of the hackathon we provide a small code environment that loads giv
  
 **Main challenge**\
 Your main task is to make this binary discrimination between images with particles and images without particles as robust and reliable as possible.
-To score the submitted model we utilize the F1-score. Among all submissions, we will determine the best model using previously unknown datasets.
+To score the submitted model we calculate the share of correctly classified. Among all submissions, we will determine the model performing the best on a  previously unknown datasets.
 
 **Optional challenge**\
 For a mobile sensor system which it is desirable for the sensor for detecting virus particles to keep the computing unit small. For this reason, the approach developed should also be able to run on an embedded device, in this case an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). This has only limited computing capacity - no CUDA-capable graphics card and only 4GB of RAM. In return, its physical dimensions are just as mean in terms of energy consumption.
 
 **Data and Code Characteristics**\
-You receive a dataset of already preprocessed images for training and another one for validating.
-Feel free to augment the training data or change the training code as only your trained model and the corresponding code will be scored. Your starting point should be the network model located in "classifier.py".
+You receive sets of raw images for training and validation. Some containing particles of interest and some containing only imaging artifacts (also called disturbances). Feel free to augment the training data or change the training code as only your final classification method will be scored.
 
 Further explanation and visualization of the data recording process:
 * [Animation of the PAMONO Sensor recording particle images](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
@@ -21,12 +20,10 @@ Further explanation and visualization of the data recording process:
 
 In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images. Extract them to the code folder "HackathonREAML2022_Classification", since this is the given standard folder. Alternatively you can also change these paths as well as the output folder in "data_paths.py".
 
-**Restrictions**\
+**Restrictions for the optional challenge**\
 Please make sure to use no more than 6GB VRAM and 6GB RAM.
 In case you submit a model for execution on the Odroid, consider that only 4GB are available together as shared RAM/VRAM.
-
-**Visualization**\
-In this task, you can use the *writeImages *variable to write the classification of true positives, true negatives, false positives and false negatives after each epoch in order to see which images cause problems in your model.
+For a more safe evaluation than just relying on the hardware parameters, you can also test your model directly on of the provided odroid devices.
 
 **Libraries**\
 In order to keep the results easier to compare, test system will use the libraries specified in the requirements.txt file.
