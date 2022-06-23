@@ -1,14 +1,19 @@
 # First Task
 
 **Challenge**\
-In this task of the hackathon we provide a small code environment that loads given training data and validation data and executes a classification network. There are two challenges for which you can submit model. You can also use one model for both challenges.
+In this task of the hackathon we provide positive and negative datasets containing raw images, i.e. the recordings that were not preprocessed. Since you cannot spot particles of interest on a raw image, you have to implement a preprocessing yourself. You may use the approach from the presentation or come up with an own solution for an improved version.
+
+We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size.
+
  
 **Main challenge**\
-Your main task is to make this binary discrimination between images with particles and images without particles as robust and reliable as possible.
-To score the submitted model we calculate the share of correctly classified. Among all submissions, we will determine the model performing the best on a  previously unknown datasets.
+Your main task is to make a binary discrimination between samples with particles and samples without particles as reliable as possible.
+To score the submitted model we will calculate the share of correctly classified images in new datasets where only the presence or absence of particles is taken into account.
+
 
 **Optional challenge**\
 For a mobile sensor system which it is desirable for the sensor for detecting virus particles to keep the computing unit small. For this reason, the approach developed should also be able to run on an embedded device, in this case an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). This has only limited computing capacity - no CUDA-capable graphics card and only 4GB of RAM. In return, its physical dimensions are just as mean in terms of energy consumption.
+
 
 **Data and Code Characteristics**\
 You receive sets of raw images for training and validation. Some containing particles of interest and some containing only imaging artifacts (also called disturbances). Feel free to augment the training data or change the training code as only your final classification method will be scored.
