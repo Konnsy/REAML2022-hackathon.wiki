@@ -5,7 +5,8 @@ In this task of the hackathon we provide positive and negative datasets containi
 
 We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size.
 
-![]( [REAML2022-hackathon](https://github.com/Konnsy/REAML2022-hackathon/wiki/figures/Task1_Example_Pipeline.pdf )
+![alt text](https://github.com/Konnsy/REAML2022-hackathon/wiki/figures/Task1_Example_Pipeline.pdf "Logo Title Text 1")
+
 
  
 **Main challenge**\
