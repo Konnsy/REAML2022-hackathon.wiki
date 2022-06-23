@@ -31,8 +31,7 @@ In case you submit a model for execution on the Odroid, consider that only 4GB a
 For a more safe evaluation than just relying on the hardware parameters, you can also test your model directly on of the provided odroid devices.
 
 **Libraries**\
-In order to keep the results easier to compare, test system will use the libraries specified in the requirements.txt file.
-
+In order to keep the results easier to compare, test system will have the libraries specified in the requirements.txt file installed.
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
 
 **In case of problems and questions**\
