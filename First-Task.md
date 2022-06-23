@@ -5,6 +5,8 @@ In this task of the hackathon we provide positive and negative datasets containi
 
 We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size.
 
+![]( REAML2022-hackathon/wiki/figures/Task1_Example_Pipeline.pdf )
+
  
 **Main challenge**\
 Your main task is to make a binary discrimination between samples with particles and samples without particles as reliable as possible.
