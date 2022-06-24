@@ -1,3 +1,2 @@
-### [Motivation](Motivation)	 
-### [First Task](First-Task)	
-
+* [Motivation](Motivation)	 
+* [First Task](First-Task)
