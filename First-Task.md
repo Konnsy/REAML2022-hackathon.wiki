@@ -5,7 +5,7 @@ In this task of the hackathon we provide positive and negative datasets containi
 
 We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size. Keep the **window size fixed to 60** in order to keep the submissions comparable.
 
-![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_Example_Pipeline.png)
+![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline_2.png)
 
  
 **Main challenge**\
