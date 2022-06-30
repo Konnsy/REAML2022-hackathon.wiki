@@ -16,8 +16,7 @@ We provide several functionalities that will be useful
 * a transform _'preprocessing_transform.py'_ to preprocess the raw code blocks with the simple difference of means calculation
  
 **Optional challenge**\
-For a mobile sensor system which it is desirable for the sensor for detecting virus particles to keep the computing unit small. For this reason, the approach developed should also be able to run on an embedded device, in this case an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). This has only limited computing capacity - no CUDA-capable graphics card and only 4GB of RAM. In return, its physical dimensions are just as mean in terms of energy consumption.
-
+Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
 
 **Data and Code Characteristics**\
 You receive sets of raw images for training and validation. Some containing particles of interest and some containing only imaging artifacts (also called disturbances). Feel free to augment the training data or change the training code as only your final classification method will be scored.
