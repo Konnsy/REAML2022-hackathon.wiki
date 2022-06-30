@@ -28,6 +28,3 @@ In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo
 In order to keep the results easier to compare, test system will have the libraries specified in the requirements.txt file installed.
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
 
-**In case of problems and questions**\
-If you encounter problems with the provided code or data, or have questions, you can contact 
- konstantin.wuestefeld@tu-dortmund.de.
