@@ -8,6 +8,7 @@ Since you cannot spot the particles on a raw image, you have to use a temporal p
 Syntactically your model has to take a tensor of size (b, 1, x, y) for batch size b and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
 
 Make the discrimination between samples with particles and samples without particles as reliable as possible. To score the submitted model we will calculate the share of correctly classified images in new datasets where the background characteristics may differ from those in the training data.
+Feel free to augment the training data and to experiment with your training code since only your final classification method will be scored.
 
 ![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline_2.png)
 
@@ -17,9 +18,6 @@ We provide several functionalities that will be useful
  
 **Optional challenge**\
 Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
-
-**Data and Code Characteristics**\
-You receive sets of raw images for training and validation. Some containing particles of interest and some containing only imaging artifacts (also called disturbances). Feel free to augment the training data or change the training code as only your final classification method will be scored.
 
 In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images. Extract them to the code folder "HackathonREAML2022_Classification", since this is the given standard folder. Alternatively you can also change these paths as well as the output folder in "data_paths.py".
 
