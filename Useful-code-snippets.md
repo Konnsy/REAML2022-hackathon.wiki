@@ -14,9 +14,12 @@ In this way, you will receive a result of the shape (b, 1, x, y).
 ## Global max pooling (get from arbitrary shapes to fixed ones)
 If you want to become agnostic of image sizes at the end of your model, you can use, e.g., global max pooling as a method to transform a tensor of the shape (b, c, x, y) with c input features per data point to a tensor of the shape (b, c):
 
-`
-    x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]
-`
+`x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]`
+
+## Save and load a pytorch model
+`torch.save(model.cpu().state_dict(), PATH)`
+`model.load_state_dict(torch.load(PATH))`
+        
 
 
 
