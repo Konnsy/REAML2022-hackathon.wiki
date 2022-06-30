@@ -4,11 +4,9 @@
 To preprocess a time window of size w in a very simple way you can take the mean of the first half of the window and subtract it from the mean of the second half of the frame.
 For an input tensor of shape (b, w, x, y) with batch size b, window size w and image sizes x and y, you can calculate these difference values using:
 
-`
-y = torch.mean(x[:,:w//2, :, :], 1)
-x2 = torch.mean(x[:,w//2:, :, :], 1)
-x = (x2-x1).unsqueeze(1)
-`
+`y = torch.mean(x[:,:w//2, :, :], 1)`\
+`x2 = torch.mean(x[:,w//2:, :, :], 1)`\
+`x = (x2-x1).unsqueeze(1)`
 
 In this way, you will receive a result of the shape (b, 1, x, y).
 
@@ -17,7 +15,7 @@ In this way, you will receive a result of the shape (b, 1, x, y).
 If you want to become agnostic of image sizes at the end of your model, you can use, e.g., global max pooling as a method to transform a tensor of the shape (b, c, x, y) with c input features per data point to a tensor of the shape (b, c):
 
 `
-x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]
+    x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]
 `
 
 
