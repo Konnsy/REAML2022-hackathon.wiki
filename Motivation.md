@@ -1,11 +1,21 @@
 # Motivation
 
-Detecting nanometer-sized particles like viruses in samples is an opportunity to quickly identify the spread of infections and thus enabling measures to quickly counteract. In this scenario, we rely on the PAMONO sensor as a basis for the visualization of nanoparticles in liquid samples. Viewing the images in Figure 1, the potential of machine learning approaches becomes clear. By analyzing the characteristic shapes of particle signals and the distinction from dynamically changing disturbances. At the same time, the fact that the disturbance characteristics change with each recording, in combination with a low availability of training data, makes it difficult to train learning approaches and requires a special focus.
+Detecting nanometer-sized particles like viruses in samples is an opportunity to quickly identify the spread of infections and thus enabling measures to quickly counteract. In this scenario, we rely on the PAMONO sensor as a basis for the visualization of nanoparticles in liquid samples. 
 
-![Figure 1](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/fig1_with_and_without_particles.png)
+Although the images taken with this sensor contain the information necessary for particle detection, it is not sufficient to analyse each image on its own since the background signal of the images is very strong and particle attachments only reveal themselves through a temporal change of particle intensities.
 
-Visualization of the data recording process:
-* [Animation of the PAMONO Sensor recording particle images](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
+After preprocessing a window of consecutive images, particles become visible spatially (marked red in the image):
+![](https://raw.githubusercontent.com/Konnsy/REAML2022-hackathon/main/wiki/figures/particles_marked.png)
+
+And can be distinguished from images containing no particles:
+![](https://raw.githubusercontent.com/Konnsy/REAML2022-hackathon/main/wiki/figures/background_example_1.png)
+
+The search for the characteristic shapes of particles is hampered by naturally occurring disturbances and their characteristics that can change with each recording, as well as by the availability of only a small amount of training data.
+For this problem, an appropriate solution is required that is as robust as possible and ideally also resource-efficient to enable the use as a rapid test in a natural environment.
+
+Visualization of the data recording process:\
+[![Animation of the PAMONO Sensor recording particle images](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/preview_PAMONO_schematic_animation_2.png)](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
 
 Further explanations of the data characteristics:
 * [Presentation (PDF) of the data characteristics](https://tu-dortmund.sciebo.de/s/70avZ47eY8PaHGI)
+
