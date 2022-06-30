@@ -3,7 +3,7 @@
 **Challenge**\
 In this task of the hackathon we provide positive and negative datasets containing raw images, i.e., the recordings that were not preprocessed. Since you cannot spot particles of interest on a raw image, you have to use a preprocessing or consider a spatiotemporal (threedimensional) input in your model. You may use the approach from the presentation or come up with an own solution for an improved version.
 
-We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size.
+We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size. Keep the window size fixed to 60 in order to keep the submissions comparable.
 
 ![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_Example_Pipeline.png)
 
