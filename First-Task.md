@@ -16,15 +16,13 @@ We provide several functionalities for you to use
 * a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/task_1/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
 * a transform _'preprocessing_transform.py'_ to preprocess the raw code blocks with the simple difference of means calculation
  
+Please make sure to use no more than 7GB VRAM and 8GB RAM.
+
 **Optional challenge**\
 Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
 
-In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images. Extract them to the code folder "HackathonREAML2022_Classification", since this is the given standard folder. Alternatively you can also change these paths as well as the output folder in "data_paths.py".
-
-**Restrictions for the optional challenge**\
-Please make sure to use no more than 6GB VRAM and 6GB RAM.
-In case you submit a model for execution on the Odroid, consider that only 4GB are available together as shared RAM/VRAM.
-For a more safe evaluation than just relying on the hardware parameters, you can also test your model directly on of the provided odroid devices.
+**How to obtain the datasets**\
+In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images.
 
 **Libraries**\
 In order to keep the results easier to compare, test system will have the libraries specified in the requirements.txt file installed.
