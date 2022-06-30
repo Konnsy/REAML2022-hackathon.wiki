@@ -17,7 +17,8 @@ If you want to become agnostic of image sizes at the end of your model, you can 
 `x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]`
 
 ## Save and load a pytorch model
-`torch.save(model.cpu().state_dict(), PATH)`
+This can be helpful to save an intermediate state of training or for submitting your trained model.
+`torch.save(model.cpu().state_dict(), PATH)`\
 `model.load_state_dict(torch.load(PATH))`
         
 
