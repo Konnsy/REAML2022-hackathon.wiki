@@ -25,6 +25,8 @@ Ensure that your model can handle limited resources while keeping a high reliabi
 In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images.
 
 **Libraries**\
-In order to keep the results easier to compare, test system will have the libraries specified in the requirements.txt file installed.
+In order to keep the results easier to compare, test system will have the libraries installed:
+* tensorflow
+
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
 
