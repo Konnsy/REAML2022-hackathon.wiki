@@ -1,18 +1,19 @@
 # First Task
 
 **Challenge**\
-In this task of the hackathon we provide positive and negative datasets containing raw images, i.e., the recordings that were not preprocessed. Since you cannot spot particles of interest on a raw image, you have to use a preprocessing or consider a spatiotemporal (threedimensional) input in your model. You may use the approach from the presentation or come up with an own solution for an improved version.
+In this task of the hackathon we provide positive and negative datasets containing raw images, i.e., the recordings that were not preprocessed. 
+Your task is to classify for each example if particles of interest can be recognized in it.
+Since you cannot spot the particles on a raw image, you have to use a temporal preprocessing before a 2d classification or consider a spatiotemporal (threedimensional) input in your model. You may use the approach from the presentation or come up with an own solution.
 
-We provide a data loader in pytorch that takes the path to a dataset and a window size and returns blocks of the given window size. Keep the **window size fixed to 60** in order to keep the submissions comparable.
+We provide a data loader in pytorch that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
+
+Syntactically your model has to take a tensor of size (b, 1, x, y) for batch size b and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
+
+Make the discrimination between samples with particles and samples without particles as reliable as possible. To score the submitted model we will calculate the share of correctly classified images in new datasets where the background characteristics may differ from those in the training data.
 
 ![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline_2.png)
 
  
-**Main challenge**\
-Your main task is to make a binary discrimination between samples with particles and samples without particles as reliable as possible.
-To score the submitted model we will calculate the share of correctly classified images in new datasets where only the presence or absence of particles is taken into account.
-
-
 **Optional challenge**\
 For a mobile sensor system which it is desirable for the sensor for detecting virus particles to keep the computing unit small. For this reason, the approach developed should also be able to run on an embedded device, in this case an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). This has only limited computing capacity - no CUDA-capable graphics card and only 4GB of RAM. In return, its physical dimensions are just as mean in terms of energy consumption.
 
