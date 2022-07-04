@@ -13,9 +13,9 @@ Feel free to augment the training data and to experiment with your training code
 ![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline_2.png)
 
 We provide several functionalities for you to use
-* a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/task_1/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
-* a transform _'preprocessing_transform.py'_ to preprocess the raw code blocks with the simple difference of means calculation
- 
+* a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
+* a transform in [mean_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/mean_transform.py) to preprocess the raw code blocks with the simple difference of means calculation
+
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
 
 **Optional challenge**\
@@ -26,7 +26,13 @@ In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo
 
 **Libraries**\
 In order to keep the results easier to compare, test system will have the libraries installed:
+* pytorch
+* numpy
+* opencv
 * tensorflow
+* scipy
+* scikit-learn
+* scikit-image
 
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
 
