@@ -29,10 +29,10 @@ In order to keep the results easier to compare, test system will have the librar
 * pytorch
 * numpy
 * opencv
-* tensorflow
 * scipy
 * scikit-learn
 * scikit-image
+* tensorflow
 
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
 
