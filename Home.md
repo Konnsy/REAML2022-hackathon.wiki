@@ -13,7 +13,7 @@ And can be distinguished from images containing no particles:
 The search for the characteristic shapes of particles is hampered by naturally occurring disturbances and their characteristics that can change with each recording, as well as by the availability of only a small amount of training data.
 For this problem, an appropriate solution is required that is as robust as possible and ideally also resource-efficient to enable the use as a rapid test in a natural environment.
 
-Visualization of the data recording process:\
+Visualization of the data recording process (click on the image to see the video):\
 [![Animation of the PAMONO Sensor recording particle images](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/preview_PAMONO_schematic_animation_2.png)](https://tu-dortmund.sciebo.de/s/jedGvNecXDLWsn1)
 
 Further explanations of the data characteristics:
