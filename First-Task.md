@@ -26,7 +26,7 @@ Ensure that your model can handle limited resources while keeping a high reliabi
 **How to obtain the datasets**\
 In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images.
 
-** Scoring **
+**Scoring**
 All submissions will be evaluated on on a previously unknown dataset. The used metrics is the number of correct classifications divided by the total number of images per dataset. The total accuracy is calculated as the mean over all dataset accuracies.
 
 **Libraries**\
