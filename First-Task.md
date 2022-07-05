@@ -3,6 +3,8 @@
 **Challenge**\
 In this task of the hackathon we provide positive and negative datasets containing raw images, i.e., the recordings that were not preprocessed. 
 Your task is to classify for each example if particles of interest can be recognized in it.
+Besides the advantage of being able to classify samples with a direct classification of infected/non-infected samples, the first task should help you become familiar with the data and thereby also lay a foundation for the second task.
+
 Since you cannot spot the particles on a raw image, you have to use a temporal preprocessing before a 2d classification or consider a spatiotemporal (threedimensional) input in your model. You may use the approach from the presentation or come up with an own solution.
 
 Syntactically your model has to take a tensor of size (b, 1, x, y) for batch size b and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
