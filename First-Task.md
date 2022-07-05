@@ -32,7 +32,6 @@ In order to keep the results easier to compare, test system will have the librar
 * scipy
 * scikit-learn
 * scikit-image
-* tensorflow
 * pillow
 
 Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
