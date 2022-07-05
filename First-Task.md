@@ -10,7 +10,7 @@ Syntactically your model has to take a tensor of size (b, 1, x, y) for batch siz
 Make the discrimination between samples with particles and samples without particles as reliable as possible. To score the submitted model we will calculate the share of correctly classified images in new datasets where the background characteristics may differ from those in the training data.
 Feel free to augment the training data and to experiment with your training code since only your final classification method will be scored.
 
-![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline_2.png)
+![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline.png)
 
 We provide several functionalities for you to use
 * a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
