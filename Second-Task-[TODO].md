@@ -11,8 +11,12 @@ The histogram shows the number of particles belonging to different size interval
 **Syntax**\
 Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
 
+The only thing that is required is the output format: TODO
+
+
 **Provided Code**\
-TODO
+* the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task) where you can use an arbitrary window size. There are no restrictions. If you want to load single images one after another, just set the window size to 1.
+* the [preproc_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/preproc_transform.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task)
 
 **Restrictions**\
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
