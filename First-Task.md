@@ -7,12 +7,13 @@ Besides the advantage of being able to classify samples with a direct classifica
 
 Since you cannot spot the particles on a raw image, you have to use a temporal preprocessing before a 2d classification or consider a spatiotemporal (threedimensional) input in your model. You may use the approach from the presentation or come up with an own solution.
 
-Syntactically your model has to take a tensor of size (b, 1, x, y) for batch size b and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
-
 Make the discrimination between samples with particles and samples without particles as reliable as possible. To score the submitted model we will calculate the share of correctly classified images in new datasets where the background characteristics may differ from those in the training data.
 Feel free to augment the training data and to experiment with your training code since only your final classification method will be scored.
 
 ![Task1 example pipeline](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task1_pipeline.png)
+
+**Syntax**\
+Your system has to take a tensor of size (b, w, x, y) for batch size b, block size w and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
 
 We provide several functionalities for you to use
 * a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
