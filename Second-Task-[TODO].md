@@ -14,7 +14,7 @@ Here you are very free in the way you use the data. You can preprocess as in tas
 The only thing that is required is the output format: TODO
 
 
-**Provided Code**\
+**Provided Code**
 * the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task) where you can use an arbitrary window size. There are no restrictions. If you want to load single images one after another, just set the window size to 1.
 * the [preproc_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/preproc_transform.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task)
 
