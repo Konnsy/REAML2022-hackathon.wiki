@@ -16,6 +16,8 @@ To accomplish this, we consider the area in which the particle of interest appea
 We can then look at these values over time and see a step in the time series. The size of this difference is proportional to the actual particle size. 
 By determining this value for each trace, we can eventually produce a size distribution that lists how often each particle size occurs in the sample under study.
 
+Feel free to deviate from this pipeline where it makes sense to you. You may also create a completely different approach that leads to a size distribution in a more accurate or a faster way. 
+
 **Syntax**\
 Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
 
