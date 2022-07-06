@@ -5,7 +5,16 @@ You receive datasets recorded from samples that were either containing no partic
 
 Determining these distributions can help determine if the detected sizes are plausible for specific pathogens which enable plausibility checks leading to a more trustworthy system. Additionally, the counts can specify a viral load to improve further plausibility checks considering domain knowledge on an infection and determine if critical thresholds for the infectivity of a tested person is reached.
 
+Below you can see a possible detection pipeline which contains different steps which can be followed to estimate the sizes of contained particles:
 ![Task2_pipeline_image](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task2_pipeline.png)
+
+After the temporal preprocessing in this example pipeline, a segmentation and detection of the blobs that become visible by eye takes place.
+The single blob positions are stored for each frame and connected with blobs from consecutive frames if there is a spatial overlap between them. The construct that holds the overlapping blobs with their temporal and spatial information is from now on called a trace.
+The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time and can therefore be considered a false classification. 
+The last step is the calculation of the relative particle sizes. Since one trace is seen as one particle, we can determine particle sizes as intensity differences between the times before and after the particle attaches. 
+To accomplish this, we consider the area in which the particle of interest appears spatially and average this value for each frame. 
+We can then look at these values over time and see a step in the time series. The size of this difference is proportional to the actual particle size. 
+By determining this value for each trace, we can eventually produce a size distribution that lists how often each particle size occurs in the sample under study.
 
 **Syntax**\
 Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
