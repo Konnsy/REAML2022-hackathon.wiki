@@ -10,10 +10,14 @@ Below you can see a possible detection pipeline which contains different steps w
 
 After the temporal preprocessing in this example pipeline, a segmentation and detection of the blobs that become visible by eye takes place.
 The single blob positions are stored for each frame and connected with blobs from consecutive frames if there is a spatial overlap between them. The construct that holds the overlapping blobs with their temporal and spatial information is from now on called a trace.
-The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time and can therefore be considered a false classification. 
-The last step is the calculation of the relative particle sizes. Since one trace is seen as one particle, we can determine particle sizes as intensity differences between the times before and after the particle attaches. 
+The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time and can therefore be considered a false classification.
+The last step is the calculation of the relative particle sizes. Since one trace is seen as one particle, we can determine particle sizes as intensity differences between the times before and after the particle attaches.
 To accomplish this, we consider the area in which the particle of interest appears spatially and average this value for each frame. 
-We can then look at these values over time and see a step in the time series. The size of this difference is proportional to the actual particle size. 
+We can then look at these values over time and detect a step in the time series:
+![step example image](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/intensity_over_time.png)
+
+
+The difference between the mean value after and the mean value before the particle attachment is proportional to the actual particle size. 
 By determining this value for each trace, we can eventually produce a size distribution that lists how often each particle size occurs in the sample under study.
 
 Feel free to deviate from this pipeline where it makes sense to you. You may also create a completely different approach that leads to a size distribution in a more accurate or a faster way.
@@ -22,7 +26,6 @@ Feel free to deviate from this pipeline where it makes sense to you. You may als
 Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
 
 The only thing that is required is the output format: TODO
-
 
 **Provided Code**
 * the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task) where you can use an arbitrary window size. There are no restrictions. If you want to load single images one after another, just set the window size to 1.
