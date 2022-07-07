@@ -42,8 +42,9 @@ Ensure that your model can handle limited resources while keeping a high reliabi
 **How to obtain the datasets**\
 TODO
 
-**Scoring**
-TODO
+**Scoring**\
+For a dataset containing an arbitrary number of images, your method has to return a list containing one intensity difference per detected particle.
+For example, if you have detected three particles with differences 40, 65 and 200, you should output a list [40, 65, 200].
 
 
 Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
