@@ -33,5 +33,5 @@ In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo
 All submissions will be evaluated on previously unknown datasets. The used metrics is the number of correct classifications divided by the total number of images per dataset. The total accuracy is calculated as the mean over all dataset accuracies.
 
 
-Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
+Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
 
