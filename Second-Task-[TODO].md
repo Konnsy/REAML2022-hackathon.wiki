@@ -25,7 +25,9 @@ Feel free to deviate from this pipeline where it makes sense to you. You may als
 **Syntax**\
 Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
 
-The only thing that is required is the output format: TODO
+The only thing that is required is the output format: 
+You have to provide a method "evaluate(fp)" that takes a path to the folder containing our test dataset and returns a list containing one intensity difference per detected particle.
+For example, if you have detected three particles with differences 40, 65 and 200, you should output a list [40, 65, 200].
 
 **Provided Code**
 * the [particles_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/particles_dataset.py) which loads the raw data and the annotations it.
@@ -43,8 +45,7 @@ Ensure that your model can handle limited resources while keeping a high reliabi
 TODO
 
 **Scoring**\
-For a dataset containing an arbitrary number of images, your method has to return a list containing one intensity difference per detected particle.
-For example, if you have detected three particles with differences 40, 65 and 200, you should output a list [40, 65, 200].
+TODO
 
 
 Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
