@@ -39,3 +39,6 @@ TODO
 
 **Scoring**
 TODO
+
+
+Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
