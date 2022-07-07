@@ -1,4 +1,3 @@
-**Libraries**\
 In order to keep the results easier to compare, test system will have the libraries installed:
 * pytorch
 * numpy
