@@ -28,7 +28,9 @@ Here you are very free in the way you use the data. You can preprocess as in tas
 The only thing that is required is the output format: TODO
 
 **Provided Code**
-* the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task) where you can use an arbitrary window size. There are no restrictions. If you want to load single images one after another, just set the window size to 1.
+* the [particles_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/particles_dataset.py) which loads the raw data and the annotations it.
+* [required by particles_dataset:] the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task).
+* [required by particles_dataset:] the [cvat_loader_util.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/cvat_loader_util.py) which loads annotation XML files and provides methods to get this data in a suitable format.
 * the [preproc_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/preproc_transform.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task)
 
 **Restrictions**\
