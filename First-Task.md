@@ -32,15 +32,6 @@ In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo
 **Scoring**
 All submissions will be evaluated on previously unknown datasets. The used metrics is the number of correct classifications divided by the total number of images per dataset. The total accuracy is calculated as the mean over all dataset accuracies.
 
-**Libraries**\
-In order to keep the results easier to compare, test system will have the libraries installed:
-* pytorch
-* numpy
-* opencv
-* scipy
-* scikit-learn
-* scikit-image
-* pillow
 
-Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
+Please note the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section.
 
