@@ -43,6 +43,7 @@ Ensure that your model can handle limited resources while keeping a high reliabi
 
 **Where to find the available datasets**\
 [https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)
+Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change.
 
 **Scoring**\
 TODO
