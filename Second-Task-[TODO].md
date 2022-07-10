@@ -42,7 +42,7 @@ Please make sure to use no more than 7GB VRAM and 8GB RAM.
 Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
 
 **Where to find the available datasets**\
-[https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)
+[https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)\
 Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change.
 
 **Scoring**\
