@@ -4,10 +4,10 @@ Detecting nanometer-sized particles like viruses in samples is an opportunity to
 
 Although the images taken with this sensor contain the information necessary for particle detection, it is not sufficient to analyse each image on its own since the background signal of the images is very strong and particle attachments only reveal themselves through a temporal change of particle intensities.
 
-After preprocessing a window of consecutive images, particles become visible spatially (marked red in the image):
+After preprocessing a window of consecutive images, particles become visible spatially (marked red in the image):\
 ![](https://raw.githubusercontent.com/Konnsy/REAML2022-hackathon/main/wiki/figures/particles_marked.png)
 
-And can be distinguished from images containing no particles:
+And can be distinguished from images containing no particles:\
 ![](https://raw.githubusercontent.com/Konnsy/REAML2022-hackathon/main/wiki/figures/background_example_1.png)
 
 The search for the characteristic shapes of particles is hampered by naturally occurring disturbances and their characteristics that can change with each recording, as well as by the availability of only a small amount of training data.
@@ -19,3 +19,10 @@ Visualization of the data recording process (click on the image to see the video
 Further explanations of the data characteristics:
 * [Presentation (PDF) of the data characteristics](https://tu-dortmund.sciebo.de/s/70avZ47eY8PaHGI)
 
+
+## Helpful information for all tasks
+There are several things to keep in mind in all tasks.
+
+* Make sure that your approaches do not overfit too much. There is relatively little training data, as is unfortunately often the case in medical applications.
+* As with all sensor applications, glitches will occur. See [natural imaging data and artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts) for more information on this topic.
+* Of course, you should adhere to the syntax specifications of the individual tasks.
