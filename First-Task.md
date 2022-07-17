@@ -1,5 +1,9 @@
 # First Task
 
+An important goal of the first task of the hackathon is to get acquainted with the data and the difficulties associated with it.
+You receive a code frame that is missing a neural network to calculate a binary classification, while the training and evaluation parts are already given. Also look at the preprocessing. Maybe you can also improve this part or even implement a completely different idea for the analysis.
+Creative solutions can pay off, but also require a good understanding of the data.
+
 **Challenge**\
 In this task of the hackathon we provide positive and negative datasets containing raw images, i.e., the recordings that were not preprocessed. 
 Your task is to classify for each example if particles of interest can be recognized in it.
