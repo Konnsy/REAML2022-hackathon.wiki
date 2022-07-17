@@ -1,5 +1,6 @@
 ## [Motivation and Data](Home)	 
 ## [First Task](First-Task)
+## [Natural Data and Artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts)
 ## [Useful Code Snippets](Useful-code-snippets)
 ## [Libraries](Libraries)
 ## [Execution on emdedded devices](Execution-on-emdedded-devices)
