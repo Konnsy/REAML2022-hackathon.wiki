@@ -38,8 +38,11 @@ For example, if you have detected three particles with differences 40, 65 and 20
 **Restrictions**\
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
 
-**Optional challenge**\
-Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
+**Efficient use of resources**\
+The results of your system are the most important aspect, but also consider the resource consumption of your approach. Task 3 will build on this task and requires a system that is executable on the Odroid N2+, an [embedded device](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices) with limited resources.
+So it makes sense to use resources efficiently already now and to keep the next task in mind during development.
+
+Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in 
 
 **Where to find the available datasets**\
 [https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)\
