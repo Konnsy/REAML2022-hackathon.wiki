@@ -1,3 +1,8 @@
+# Goal of the Hackathon
+The goal of this hackathon is, besides having a good time, of course, is to learn something about the analysis of natural data. You will be provided with  sensor recordings and a code framework that shows how an analysis pipeline for detecting nanoparticles in liquid samples can be accomplished. 
+You can follow the existing path and try to implement the most effective or most efficient models or follow creative ideas to generate the wanted output.  Low availability and imperfect training data, which regularly occurs in real applications and imaging artifacts will require additional thoughts on possible problems and solutions.
+For the given system, also ressource constraints apply and have to be considered explicitly in one of the tasks.
+
 # Motivation and Data
 
 Detecting nanometer-sized particles like viruses in samples is an opportunity to quickly identify the spread of infections and thus enabling measures to quickly counteract. In this scenario, we rely on the PAMONO sensor as a basis for the visualization of nanoparticles in liquid samples. 
