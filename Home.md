@@ -24,5 +24,5 @@ Further explanations of the data characteristics:
 There are several things to keep in mind in all tasks.
 
 * Make sure that your approaches do not overfit too much. There is relatively little training data, as is unfortunately often the case in medical applications.
-* As with all sensor applications, glitches will occur. See [natural imaging data and artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts) for more information on this topic.
+* As with all sensor applications, disturbances will occur. See [natural imaging data and artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts) for more information on this topic.
 * Of course, you should adhere to the syntax specifications of the individual tasks.
