@@ -1,5 +1,7 @@
 ## [Motivation and Data](Home)	 
-## [First Task](First-Task)
+## [Task 1](First-Task)
+## [Task 2](Second-Task)
+## [Task 3](Third-Task)
 ## [Natural Data and Artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts)
 ## [Useful Code Snippets](Useful-code-snippets)
 ## [Libraries](Libraries)
