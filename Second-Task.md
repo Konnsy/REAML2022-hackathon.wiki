@@ -1,3 +1,10 @@
+Although a binary classification is a good start, determining concentrations and the sizes of particles offers several advantages. 
+
+Since the antibody layer used in the instrument reacts only to certain particles, knowledge about them can be combined with the detections to achieve verifiability of the results and to make statements about possible infectivity.
+After calibration of the system with reference samples whose size distributions are known, detected size distributions can be used to check whether the predicted sizes are within the range plausible for a pathogen. In this way, outliers can thus be detected as false detections. 
+The determined counts can also be linked to domain knowledge for plausibility checks and the infectiousness of a sample can be estimated.
+
+
 # Challenge
 This task is about much more than just classifying an image. However, the experience you gained in the first task will help you with this one.
 You receive datasets recorded from samples that were either containing no particles, particles of one physical size or mixtures of multiple physical sizes. Your system should be able to determine a size distribution. Here you can see example distributions visualized in histograms showing particle counts belonging to specific intensity intervals.
