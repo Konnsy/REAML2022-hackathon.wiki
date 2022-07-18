@@ -1,7 +1,9 @@
 # Goal of the Hackathon
-The goal of this hackathon is, besides having a good time, of course, is to learn something about the analysis of natural data. You will be provided with  sensor recordings and a code framework that shows how an analysis pipeline for detecting nanoparticles in liquid samples can be accomplished. 
-You can follow the existing path and try to implement the most effective or most efficient models or follow creative ideas to generate the wanted output.  Low availability and imperfect training data, which regularly occurs in real applications and imaging artifacts will require additional thoughts on possible problems and solutions.
+The goal of this hackathon is, besides having a good time, of course, is to learn something about the analysis of natural data in a practical application. 
+You will be provided with  sensor recordings and a code framework that shows how an analysis pipeline for detecting nanoparticles in liquid samples can be accomplished. 
+You can follow the existing path trying to implement the most effective or most efficient models in the given pipeline or become creative developing a completely new approach. Low availability and imperfect training data, which regularly occurs in real applications and imaging artifacts will require additional thoughts on possible problems and solutions.
 For the given system, also ressource constraints apply and have to be considered explicitly in one of the tasks.
+
 
 # Motivation and Data
 
