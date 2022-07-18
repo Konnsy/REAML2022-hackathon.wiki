@@ -25,14 +25,13 @@ We provide several functionalities for you to use
 **Restrictions**\
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
 
-**Optional challenge**\
-Ensure that your model can handle limited resources while keeping a high reliability and execution speed. Our system of choice is the Odroid N2+ which is described in [Execution on emdedded devices](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices).
-
 **How to obtain the datasets**\
 In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images.
 
 **Scoring**
-All submissions will be evaluated on previously unknown datasets. The used metrics is the number of correct classifications divided by the total number of images per dataset. The total accuracy is calculated as the mean over all dataset accuracies.
+All submissions will be evaluated on previously unknown datasets. 
+To score the predictions we will calculate the accuracy (tp / (tp + fn) + tn / (tn + fp)) * 0.5 that gives the share of correct positive and negative examples classified correctly (normalized by the total counts).
+The total accuracy is calculated as the mean over all dataset accuracies.
 
 
 Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
