@@ -1,16 +1,15 @@
 Although a binary classification is a good start, determining concentrations and the sizes of particles offers several advantages. 
 
 Since the antibody layer used in the instrument reacts only to certain particles, knowledge about them can be combined with the detections to achieve verifiability of the results and to make statements about possible infectivity.
-After calibration of the system with reference samples whose size distributions are known, detected size distributions can be used to check whether the predicted sizes are within the range plausible for a pathogen. In this way, outliers can thus be detected as false detections. 
-The determined counts can also be linked to domain knowledge for plausibility checks and the infectiousness of a sample can be estimated.
+After calibration of the system with reference samples whose size distributions are known, detected size distributions can be used to check whether the predicted sizes are within the range plausible for a pathogen. In this way, outliers can be detected as false detections. 
+The determined counts can also be linked to domain knowledge for plausibility checks and can help decide if critical thresholds for the infectivity are reached.
+All this leads to a more informative and more trustworthy system.
 
 
 # Challenge
 This task is about much more than just classifying an image. However, the experience you gained in the first task will help you with this one.
 You receive datasets recorded from samples that were either containing no particles, particles of one physical size or mixtures of multiple physical sizes. Your system should be able to determine a size distribution. Here you can see example distributions visualized in histograms showing particle counts belonging to specific intensity intervals.
 ![size_histograms](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/size_histograms.png)
-
-Determining these distributions can help determine if the detected sizes are plausible for specific pathogens which enable plausibility checks leading to a more trustworthy system. Additionally, the counts can specify a viral load to improve further plausibility checks considering domain knowledge on an infection and determine if critical thresholds for the infectivity of a tested person is reached.
 
 Below you can see a possible detection pipeline which contains different steps which can be followed to estimate the sizes of contained particles:
 ![Task2_pipeline_image](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task2_pipeline.png)
