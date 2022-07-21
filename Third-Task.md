@@ -13,3 +13,6 @@ The device has only limited computing power and no CUDA-capable graphics card. T
 
 ### Testing on site
 You can test your code on some of these devices on site. Use them to check if your approach is able to be executed on them. As well, you can evaluate assumptions about the speed of operations and of your overall system in the development process. If you want to adapt the system to your need, please ask before doing so.
+
+### Scoring
+TODO
