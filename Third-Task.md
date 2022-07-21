@@ -1,4 +1,4 @@
-This task is a specialization of the [SecondTask](https://github.com/Konnsy/REAML2022-hackathon/wiki/Second-Task). 
+This task is a specialization of the [SecondTask](https://github.com/Konnsy/REAML2022-hackathon/wiki/Second-Task). Try to modify your solution to meet updated needs.
 
 When targeting a mobile usage of your system, you will encounter constraints that will force you to save ressource consumption. 
 In this case, you depend on your system to run on an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). It is an embedded system that is small compared to a regular PC or laptop computer and consumes less energy. It could thus be built right into the sensor and run for a limited time on a battery. 
