@@ -1,8 +1,15 @@
 This task is a specialization of the [SecondTask](https://github.com/Konnsy/REAML2022-hackathon/wiki/Second-Task). 
 
 When targeting a mobile usage of your system, you will encounter constraints that will force you to save ressource consumption. 
-In this case, you depend on your system to run on an Odroid n2+. It is an embedded system that is small compared to a regular PC or laptop computer and consumes less energy. It could thus be built right into the sensor and run for a limited time on a battery. 
+In this case, you depend on your system to run on an [Odroid N2+](https://www.hardkernel.com/shop/odroid-n2-with-4gbyte-ram-2/). It is an embedded system that is small compared to a regular PC or laptop computer and consumes less energy. It could thus be built right into the sensor and run for a limited time on a battery. 
 
 ![foto of an odroid n2+](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Odroid_foto.jpg)
 
-You have to make sure that your model does not use more memory than is available so that you can run it on the device.
+### Memory
+You have to make sure that your model does not use more memory than available on the device. This means that 4GB of RAM are available for the operating system (already installed) and all parts of your detection system. Keep in mind that a lower memory consumption and less memory operations (loading, writing, copying data) often mean a lower energy consumption.
+
+### Computation Power
+The device has only limited computing power and no CUDA-capable graphics card. Try to find an efficient way to use its resources.
+
+### Testing on site
+You can test your code on some of these devices on site. Use them to check if your approach is able to be executed on them. As well, you can evaluate assumptions about the speed of operations and of your overall system in the development process. If you want to adapt the system to your need, please ask before doing so.
