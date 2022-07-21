@@ -11,6 +11,11 @@ You have to make sure that your model does not use more memory than available on
 ### Computation Power
 The device has only limited computing power and no CUDA-capable graphics card. Try to find an efficient way to use its resources.
 
+### Ressource Measurements
+In order to measure the demands of your detection system, have a look at some suggestions in TODO
+Instead of trying your models out on an Odroid directly, you can see beforehand if it is plausible that it will run on it. 
+This can save some time and can help you in the development process.
+
 ### Testing on site
 You can test your code on some of these devices on site. Use them to check if your approach is able to be executed on them. As well, you can evaluate assumptions about the speed of operations and of your overall system in the development process. If you want to adapt the system to your need, please ask before doing so.
 
