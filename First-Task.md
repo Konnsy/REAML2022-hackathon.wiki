@@ -18,9 +18,8 @@ Feel free to augment the training data and to experiment with your training code
 Your system has to take a tensor of size (b, w, x, y) for batch size b, block size w and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
 
 **Provided Code**\
-We provide several functionalities for you to use
-* a dataset class in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) that returns blocks of raw images. It takes the path to a dataset and a window size - **only use the window size of 60** in order to keep the submissions comparable.
-* a transform in [preproc_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/preproc_transform.py) to preprocess the raw code blocks with the simple difference of means calculation
+In [task1_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task1_code_frame) you can find a code frame to start with. The only operation that is not implement is the classification method. 
+Try to find a good solution for this. It may also be worth taking a closer look at the timing information. Feel free to get creative and replace any parts except the dataset in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py). This should remain the same for a good comparability including the window size of 60 frames.
 
 **Restrictions**\
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
@@ -34,5 +33,5 @@ To score the predictions we will calculate the accuracy (tp / (tp + fn) + tn / (
 The total accuracy is calculated as the mean over all dataset accuracies.
 
 
-Before you start: Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
+
 
