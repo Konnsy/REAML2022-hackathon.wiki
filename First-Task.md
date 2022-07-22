@@ -18,8 +18,8 @@ Feel free to augment the training data and to experiment with your training code
 Your system has to take a tensor of size (b, w, x, y) for batch size b, block size w and image dimensions x and y. With this input it has to output a tensor of size (b, 1), where the values have to be between 0 and 1 to represent a confidence that a particle is contained (higher confidence means higher trust in the presence of at least one particle).
 
 **Provided Code**\
-In [task1_code_frame](https://github.com/Konnsy/REAML2022-hackathon/main/provided_code/code_snippets/task1_code_frame) you can find a code frame to start with. The only operation that is not implement is the classification method. 
-Try to find a good solution for this. It may also be worth taking a closer look at the timing information. Feel free to get creative and replace any parts except the dataset in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/main/provided_code/code_snippets/raw_dataset.py). This should remain the same for a good comparability including the given window size of 60 frames.
+In [task1_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task1_code_frame) you can find a code frame to start with. The only operation that is not implement is the classification method. 
+Try to find a good solution for this. It may also be worth taking a closer look at the timing information. Feel free to get creative and replace any parts except the dataset in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/code_snippets/raw_dataset.py). This should remain the same for a good comparability including the given window size of 60 frames.
 
 **Restrictions**\
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
