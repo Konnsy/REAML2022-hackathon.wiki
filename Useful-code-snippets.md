@@ -23,7 +23,7 @@ This can be helpful to save an intermediate state of training or for submitting 
         
 
 ## Measuring Resource Consumptions
-Below you can find examples to measure the time it takes to compute torch calculations and to measure the reserved memory.
+Below you can find examples to measure the time it takes to compute torch calculations and to measure the used memory.
 
 ### Example to measure execution times
 `import torch`\
@@ -38,7 +38,7 @@ Below you can find examples to measure the time it takes to compute torch calcul
 `print(prof.key_averages().table(sort_by="cpu_time_total", row_limit=10))`
 
 
-### Example to measure consumed memory
+### Example to measure the used memory
 `import torch`\
 `import torchvision.models as models`\
 `from torch.profiler import profile, record_function, ProfilerActivity`\
