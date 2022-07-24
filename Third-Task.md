@@ -12,7 +12,7 @@ You have to make sure that your model does not use more memory than available on
 The device has only limited computing power and no CUDA-capable graphics card. Try to find an efficient way to use its resources.
 
 ### Ressource Measurements
-In order to measure the demands of your detection system, have a look at some suggestions in TODO
+In order to measure the demands of your detection system, have a look at the examples in the [code snippets](https://github.com/Konnsy/REAML2022-hackathon/wiki/Useful-code-snippets#measuring-resource-consumptions) to measure the used time and memory of an execution.
 Instead of trying your models out on an Odroid directly, you can see beforehand if it is plausible that it will run on it. 
 This can save some time and can help you in the development process.
 
