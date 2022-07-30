@@ -25,7 +25,7 @@ Try to find a good solution for this. It may also be worth taking a closer look 
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
 
 **How to obtain the datasets**\
-In [https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj9](https://tu-dortmund.sciebo.de/s/IV5R5q5trCQnSgj) (Password giRT%6fe$fre) you can find positive (dataset_pos, dataset_pos_test) and negative (dataset_neg, dataset_neg_test)  example images.
+In [https://tu-dortmund.sciebo.de/s/Tj7665zMS62Gfkz](https://tu-dortmund.sciebo.de/s/Tj7665zMS62Gfkz) you can find positive and negative example images for the binary classification task.
 
 **Scoring**
 All submissions will be evaluated on previously unknown datasets. 
