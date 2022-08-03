@@ -11,4 +11,4 @@ The test systems will have additional libraries installed:
 * scikit-learn
 * scikit-image
 
-Please refrain from relying on other libraries without asking. Contact us if you are not sure if you are allowed to use certain functionalities.
+In principle, you may use other libraries, but please refrain from doing that without asking. You can also contact us if you are not sure if you are allowed to use certain functionalities.
