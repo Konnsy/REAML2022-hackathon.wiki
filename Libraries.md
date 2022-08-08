@@ -1,10 +1,14 @@
 For using the given example codes, you have to have the following libraries installed
-* numpy: pip install numpy
-* torch: https://pytorch.org/get-started/locally/ (please note, that you have to choose between the CPU and the CUDA version)
-* opencv: pip install opencv-python
-* matplotlib: pip install matplotlib
-* xmltodict: pip install xmltodict
-* pillow: pip install Pillow
+* numpy
+* torch
+* opencv
+* matplotlib
+* xmltodict
+* pil
+
+Installation commands
+* install first part via: pip install opencv-python numpy Pillow matplotlib xmltodict
+* install second part following the instructions on https://pytorch.org/get-started/locally/ (please note, that you have to choose between the CPU and the CUDA version)
 
 The test systems will have additional libraries installed:
 * scipy
