@@ -5,4 +5,5 @@
 ## [Natural Data and Artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts)
 ## [Useful Code Snippets](Useful-code-snippets)
 ## [Libraries](Libraries)
+## [Increasing Training Resources](Increasing-Training-Resources)
 ## [Problems and Questions](Problems-and-Questions)
