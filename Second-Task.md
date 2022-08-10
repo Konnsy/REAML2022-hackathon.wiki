@@ -1,31 +1,21 @@
 Although a binary classification is a good start, determining concentrations offers advantages. 
 
-Since the antibody layer used in the instrument reacts only to certain particles, knowledge about them can be combined with the detections to achieve verifiability of the results and to make statements about possible infectivity.
-After calibration of the system with reference samples whose size distributions are known, detected size distributions can be used to check whether the predicted sizes are within the range plausible for a pathogen. In this way, outliers can be detected as false detections. 
-The determined counts can also be linked to domain knowledge for plausibility checks and can help decide if critical thresholds for the infectivity are reached.
-All this leads to a more informative and more trustworthy system.
-
 # Challenge
 This task is about much more than just classifying an image. However, the experience you gained in the first task will help you with this one.
-You receive datasets recorded from samples that were either containing no particles, particles of one physical size or mixtures of multiple physical sizes. 
+You receive datasets recorded from samples that were either containing no particles, particles of one physical size or mixtures of multiple physical sizes. Therefore, your system should be able to detect particles with different visibilities.
 
 Below you can see a possible detection pipeline which contains different steps which can be followed to estimate the sizes of contained particles:
 ![Task2_pipeline_image](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task2_pipeline.png)
 
-After the temporal preprocessing in this example pipeline, a segmentation and detection of the blobs that become visible by eye takes place.
-The single blob positions are stored for each frame and connected with blobs from consecutive frames if there is a spatial overlap between them. The construct that holds the overlapping blobs with their temporal and spatial information is from now on called a trace.
-The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time and can therefore be considered a false classification.
+After the temporal preprocessing, a segmentation and detection of the segmented blobs takes place.
+The single blob positions are stored for each frame individually and connected with those from previous or following frames if there is a spatial overlap between them. The structure that holds the positional and temporal information on overlapping blobs is from now on called a trace.
+The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time or do not contain the characteristic shape of particle time series. Some traces can therefore be removed when they are discovered to be false classification.
 
-The difference between the mean value after and the mean value before the particle attachment is proportional to the actual particle size. 
-By determining this value for each trace, we can eventually produce a size distribution that lists how often each particle size occurs in the sample under study.
-
-Feel free to deviate from this pipeline where it makes sense to you. You may also create a completely different approach that leads to a more accurate or  faster detection system.
+Feel free to deviate from this pipeline where it makes sense to you. You may also create a completely different approach that leads to a more accurate or  faster detection system. Just make sure to be able to predict a number of particles from a given path containing a dataset.
 
 **Syntax**\
-Here you are very free in the way you use the data. You can preprocess as in task 1 and then continue in two dimensions until you include the raw data again to determine the particle sizes. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a suitable approach.
+Here you are free in the way you use the data. You can preprocess as in Task 1 and then continue in two dimensions until you include the raw data again to determine the particle counts. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a recurrent network.
 
-The only thing that is required is the output format: 
-You have to provide a method "evaluate(folder_path)" that takes a path to the folder containing our test dataset and returns the count of spotted particles.
 
 **Provided Code**
 * the [particles_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/particles_dataset.py) which loads the raw data and the annotations it.
@@ -46,5 +36,6 @@ Please note that the annotations were made manually on preprocessed images that 
 
 **Scoring**\
 Your system will be evaluated on prevously unknown datastes and has to predict the number of particles that can found starting from the raw data.
-With a known number of particles and your predicted number, we calculate the difference between these values to score you approach.
+With a known number of particles and your predicted number, we calculate the difference abs(count_predicted - count_known) / max(count_predicted, count_known) between these values to score you approach.
+
 
