@@ -15,12 +15,17 @@ In this way, you will receive a result of the shape (b, 1, x, y).
 If you want to become agnostic of image sizes at the end of your model, you can use, e.g., global max pooling as a method to transform a tensor of the shape (b, c, x, y) with c input features per data point to a tensor of the shape (b, c):
 
 `x = torch.max(x.view(*x.shape[:2], -1), dim=2)[0]`
+     
+## Sampling a fixed number of entries from a one-dimensional tensor (e.g., for time analyses)
+generate a fixed number (here: 100) of indices in the available range of a tensor x\
+`idcs = torch.linspace(start=0, end=x.shape[0]-1, steps=100).to(torch.long)`\
+then sample values\
+`x[idcs]`
 
 ## Save and load a pytorch model
-This can be helpful to save an intermediate state of training or for submitting your trained model.
+This can be helpful to save an intermediate state of training or for submitting the weights of a trained model.
 `torch.save(model.cpu().state_dict(), PATH)`\
 `model.load_state_dict(torch.load(PATH))`
-        
 
 ## Measuring Resource Consumptions
 Below you can find examples to measure the time it takes to compute torch calculations and to measure the used memory.
@@ -51,12 +56,3 @@ Below you can find examples to measure the time it takes to compute torch calcul
 `    result = model(inputs)`\
 
 `print(prof.key_averages().table(sort_by="self_cpu_memory_usage", row_limit=10))`
-
-
-### Sampling a fixed number of entries from a one-dimensional tensor (e.g., for time analyses)
-generate a fixed number (here: 100) of indices in the available range of a tensor x\
-`idcs = torch.linspace(start=0, end=x.shape[0]-1, steps=100).to(torch.long)`\
-then sample values\
-`x[idcs]`
-
-
