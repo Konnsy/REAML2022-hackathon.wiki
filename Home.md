@@ -34,3 +34,6 @@ There are several things to keep in mind in all tasks.
 * As with all sensor applications, disturbances will occur. See [natural imaging data and artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts) for more information on this topic.
 * Of course, you should respect the syntax specifications of the individual tasks.
 * You do not necessarily have to use machine learning approaches. You can also replace those parts with different types of methods if they seem more promising.
+
+## Before you start
+Have a look at the [Libraries](https://github.com/Konnsy/REAML2022-hackathon/wiki/Libraries) section for information on the allowed libraries.
