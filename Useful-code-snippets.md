@@ -51,3 +51,12 @@ Below you can find examples to measure the time it takes to compute torch calcul
 `    result = model(inputs)`\
 
 `print(prof.key_averages().table(sort_by="self_cpu_memory_usage", row_limit=10))`
+
+
+### Sampling a fixed number of entries from a one-dimensional tensor (e.g., for time analyses)
+generate a fixed number (here: 100) of indices in the available range of a tensor x\
+`idcs = torch.linspace(start=0, end=x.shape[0]-1, steps=100).to(torch.long)`\
+then sample values\
+`x[idcs]`
+
+
