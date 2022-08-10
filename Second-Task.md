@@ -36,6 +36,8 @@ Please note that the annotations were made manually on preprocessed images that 
 
 **Scoring**\
 Your system will be evaluated on prevously unknown datastes and has to predict the number of particles that can found starting from the raw data.
-With a known number of particles and your predicted number, we calculate the difference abs(count_predicted - count_known) / max(count_predicted, count_known) between these values to score you approach.
+With a known number of particles and your predicted number, we calculate the difference 
+`abs(count_predicted - count_known) / max(count_predicted, count_known)`
+between these values to score your approach.
 
 
