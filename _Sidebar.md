@@ -3,6 +3,7 @@
 ## [Task 2](Second-Task)
 ## [Task 3](Third-Task)
 ## [Natural Data and Artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts)
+## [How To Submit](How-To-Submit)
 ## [Useful Code Snippets](Useful-code-snippets)
 ## [Libraries](Libraries)
 ## [Increasing Training Resources](Increasing-Training-Resources)
