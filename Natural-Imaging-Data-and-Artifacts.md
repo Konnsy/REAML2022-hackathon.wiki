@@ -2,8 +2,6 @@ When working with sensor image data, imaging artifacts should always be taken in
 This applies most of all to on-site use, but can also not be avoided completely in a laboratory environment.
 Influences like external impacts and contaminations of the analyzed samples, e.g. with dust or air bubbles, but also imperfect calibration of the optical instruments and temperature dependencies have the potential to make a detection of nanoparticles, especially smaller particles, harder.
 
-Although the image series that you receive are intentionally chosen in a way that they won't be too hard for the relatively short time of the hackathon, but even in these, some image artifacts are visible.
-
 ## Spatial examples
 Examples for imaging artifacts can be seen in the preprocessed images of datasets recorded earlier.
 ![https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/imaging_artifacts.png](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/imaging_artifacts.png)
