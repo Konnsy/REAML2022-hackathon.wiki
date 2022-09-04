@@ -6,7 +6,7 @@ Influences like external impacts and contaminations of the analyzed samples, e.g
 Examples for imaging artifacts can be seen in the preprocessed images of datasets recorded earlier.
 ![https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/imaging_artifacts.png](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/imaging_artifacts.png)
 
-Not only external influence can cause arifacts. Below you can see gold foil with defects that are visible as plain gray regions.
+Not only external influence can cause artifacts. Below you can see gold foil with defects that are visible as plain gray regions.
 ![https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/gold_foil_defects.png](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/gold_foil_defects.png)
 
 ## Temporal examples
