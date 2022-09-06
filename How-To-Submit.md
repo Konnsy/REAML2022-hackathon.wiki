@@ -3,7 +3,7 @@
 * Submit all needed files. Do not forget to include the trained model weights (if you trained anything).
 * A submission must be packed into in a .zip file (no loose files).
 * Give the files that you want to submit unique names (name of your team or team members and time of submission).
-* You may submit multiple times, make sure to specify the new submission time.
+* You may submit multiple times, but make sure to specify the new submission time.
 * Mark your final submission with "_final" when you know you are done with a task.
 
 
