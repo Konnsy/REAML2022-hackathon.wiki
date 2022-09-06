@@ -4,7 +4,7 @@
 To preprocess a time window of size w in a very simple way you can take the mean of the first half of the window and subtract it from the mean of the second half of the frame.
 For an input tensor of shape (b, w, x, y) with batch size b, window size w and image sizes x and y, you can calculate these difference values using:
 
-`y = torch.mean(x[:,:w//2, :, :], 1)`\
+`x1 = torch.mean(x[:,:w//2, :, :], 1)`\
 `x2 = torch.mean(x[:,w//2:, :, :], 1)`\
 `x = (x2-x1).unsqueeze(1)`
 
