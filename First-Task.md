@@ -1,5 +1,5 @@
 An important goal of the first task of the hackathon is to get acquainted with the data and the difficulties associated with it.
-You receive a code frame that is missing a neural network to preform a binary classification, while the training and evaluation parts are already given. Also look at the preprocessing. While looking at the preprocessing, we encourage you to try to improve this part or even implement a completely different idea for the analysis.
+You receive a code frame that is missing a neural network to preform a binary classification, while the training and evaluation parts are already given. While looking at the preprocessing, we encourage you to try to improve this part or even implement a completely different idea for the analysis.
 Creative solutions can pay off, but also require a good understanding of the data.
 
 **Challenge**\
