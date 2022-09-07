@@ -32,10 +32,11 @@ So, it makes sense to use resources efficiently already now, and keeping the nex
 
 **Where to find the available datasets**\
 [https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)\
-Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change.
+Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change. 
+Here also you are free to use the sets in the way you like: you decide about the split into training, validation and test sets. We recommend to start with training one or few sets in order to explore a sufficient model before training it with more data.
 
 **Scoring**\
-Your system will be evaluated on prevously unknown datastes and has to predict the number of particles that can found starting from the raw data.
+Your system will be evaluated on previously unknown datasets and has to predict the number of particles that can found starting from the raw data.
 With a known number of particles and your predicted number, we calculate the difference 
 `abs(count_predicted - count_known) / max(count_predicted, count_known)`
 between these values to score your approach.
