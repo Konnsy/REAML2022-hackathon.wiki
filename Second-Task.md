@@ -38,7 +38,7 @@ Here also you are free to use the sets in the way you like: you decide about the
 **Scoring**\
 Your system will be evaluated on previously unknown datasets and has to predict the number of particles that can found starting from the raw data.
 With a known number of particles and your predicted number, we calculate the difference 
-`abs(count_predicted - count_known) / max(count_predicted, count_known)`
+`1.0 - abs(count_predicted - count_known) / max(count_predicted, count_known)`
 between these values to score your approach.
 
 
