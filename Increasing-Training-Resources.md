@@ -4,6 +4,6 @@ Depending on how your approach is designed, your own GPU or CPU will be sufficie
 Make sure that GPU usage is set.
 To activate, select
 Runtime -> Change runtime type -> select **GPU** as Hardware accelerator
-otherwise only CPU will be used which will slow down the whole training process.
+otherwise only CPU will be used which will slow down the training process.
 
 
