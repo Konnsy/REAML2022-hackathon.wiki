@@ -14,7 +14,8 @@ The trace filter then sorts out traces that do not fulfil certain criteria, e.g.
 Feel free to deviate from this pipeline, where it makes sense to you. You may also create a completely different approach with a more accurate or faster detection system. Just make sure to be able to predict a number of particles from a given path containing a dataset.
 
 **Syntax**\
-Here you are free in the way you use the data. You can preprocess as in Task 1 and then continue in two dimensions until you include the raw data again to determine the particle counts. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a recurrent network.
+Here you are free in the way you use the data. You can preprocess as in Task 1 and then continue in two dimensions until you include the raw data again to determine the particle counts. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a recurrent network. 
+You may also change window sizes if you want to.
 
 **Provided Code**\
 In [task2_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task2_code_frame) you can find a code frame to start with. Classification and blob detection are not implemented. Develop ideas on how to implement them.
