@@ -7,7 +7,7 @@
 * Let us know when you finished the task and tested your solution on one of the Odroid computers
 * We will come to that place with test data
 * Run your solution with that data with one of us present
-* Give us the returned result file
+* Transfer the returned result file
 
 ### Pay attention to the time limits
 * Submission of the first task before 17:00
