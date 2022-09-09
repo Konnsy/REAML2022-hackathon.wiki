@@ -19,7 +19,7 @@ Your system has to take a tensor of size (b, w, x, y) for batch size b, block si
 
 **Provided Code**\
 In [task1_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task1_code_frame) you can find a code frame to start with. The only operation that is not implemented is the classification method. 
-Try to define a good network and fitting meta parameters. Data augmentation could also be helpful. The dataset in [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/code_snippets/raw_dataset.py) must remain the same in order to preserve comparability (including the given window size of 60 frames). Keep the test method at the end unchanged so that you can evaluate new, previously unknown datasets and submit your results.
+Try to define a good network and fitting meta parameters. Data augmentation could also be helpful. The dataset in raw_dataset.py must remain the same in order to preserve comparability (including the given window size of 60 frames). Keep the test method at the end unchanged so that you can evaluate new, previously unknown datasets and submit your results.
 
 **Restrictions**\
 Please make sure to use no more than 6GB VRAM and 8GB RAM.
