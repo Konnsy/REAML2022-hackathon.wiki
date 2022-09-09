@@ -25,8 +25,7 @@ It may also be worth taking a closer look at the timing information. Feel free t
 Please make sure to use no more than 7GB VRAM and 8GB RAM.
 
 **How to obtain the datasets**\
-In [https://tu-dortmund.sciebo.de/s/Tj7665zMS62Gfkz](https://tu-dortmund.sciebo.de/s/Tj7665zMS62Gfkz) you can find positive and negative example images for the binary classification task. 
-You are free to use the sets in the way you like: you decide about the split into training, validation and test sets. 
+In [https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao](https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao) you can find positive and negative example images for the binary classification task.
 
 **Scoring**
 All submissions will be evaluated on previously unknown datasets. 
