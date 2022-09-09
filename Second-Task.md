@@ -18,6 +18,7 @@ Here you are free in the way you use the data. You can preprocess as in Task 1 a
 
 **Provided Code**\
 In [task2_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task2_code_frame) you can find a code frame to start with. Classification and blob detection are not implemented. Develop ideas on how to implement them.
+Make sure that test analysis at the end of the code works so that you can produce results for your submission when we give you previously unknown test data sets.
 
 **Restrictions**\
 Make sure to use no more than 6GB VRAM and 8GB RAM.
