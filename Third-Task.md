@@ -9,10 +9,11 @@ In this case, you depend on your system to run on an [Odroid N2+](https://www.ha
 You have to make sure that your model does not use more memory than available on the device. there are in total 4GB of RAM available for the operating system (already installed) and all parts of your detection system. Effectively, this means that only about 2.6GiB are available for your program.
 Keep in mind that a lower memory consumption and fewer memory operations (loading, writing, copying data) often result in a lower energy consumption.
 
-
-
 ### Computation Power
 The device has only limited computing power and no CUDA-capable graphics card. Try to find an efficient way to use its resources.
+
+### Provided Code
+Use your code from Task 2. Make sure that test analysis at the end of the code works so that you can produce results for your submission when we give you previously unknown test data sets.
 
 ### Ressource Measurements
 In order to measure the demands of your detection system, have a look at the examples in the [code snippets](https://github.com/Konnsy/REAML2022-hackathon/wiki/Useful-code-snippets#measuring-resource-consumptions) to measure the used time and memory of an execution.
