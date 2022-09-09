@@ -16,12 +16,8 @@ Feel free to deviate from this pipeline, where it makes sense to you. You may al
 **Syntax**\
 Here you are free in the way you use the data. You can preprocess as in Task 1 and then continue in two dimensions until you include the raw data again to determine the particle counts. Alternatively, you can view the input directly in three-dimensional blocks of any size or, without using blocks, feed the raw images one by one into a recurrent network.
 
-
-**Provided Code**
-* the [particles_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/particles_dataset.py) which loads the raw data and the annotations it.
-* [required by particles_dataset:] the [raw_dataset.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/raw_dataset.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task).
-* [required by particles_dataset:] the [cvat_loader_util.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/cvat_loader_util.py) which loads annotation XML files and provides methods to get this data in a suitable format.
-* the [preproc_transform.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/preproc_transform.py) from [First Task](https://github.com/Konnsy/REAML2022-hackathon/wiki/First-Task)
+**Provided Code**\
+In [task2_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task2_code_frame) you can find a code frame to start with. Classification and blob detection are not implemented. Develop ideas on how to implement them.
 
 **Restrictions**\
 Make sure to use no more than 6GB VRAM and 8GB RAM.
