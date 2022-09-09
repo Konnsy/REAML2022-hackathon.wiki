@@ -26,4 +26,4 @@ You can test your code on some of these devices on site. Use them to check if yo
 ### Scoring
 TODO
 
-Make sure that your model has an accuracy of above X% on average for the validation sets. Under this condition we will determine the fastest solution on site.
+Make sure that your model has an accuracy of above X% on average for the validation sets given in task 2. Under this condition we will determine the fastest solution on site.
