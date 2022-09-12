@@ -12,15 +12,18 @@ In this way, you will receive a result of the shape (b, 1, x, y).
 
 ## Visualization
 ###  Write preprocessed file as an image to check the data characteristics
-`from helper import writeBoxesToImage, scale`\
+`from helper import scale`\
 `import cv2`\
 `img_out = (scale(img, (0,1))*255).view(img.shape[-2:]).cpu().numpy().astype(np.uint8)`\
 `cv2.imwrite("filename.png", img_out)`
 
 ###  Write detected boxes to a preprocessed image file
 Boxes must be a list of (x1,y1,x2,y2) values\
+`from helper import scale, writeBoxesToImage`\
+`import cv2`\
 `img_out = ... (like above)`\
-`img_out = writeBoxesToImage(img_out, boxes)`
+`img_out = writeBoxesToImage(img_out, boxes)`\
+`cv2.imwrite("filename.png", img_out)`
 
 ## Global max pooling (get from arbitrary shapes to fixed ones)
 If you want to become agnostic of image sizes at the end of your model, you can use, e.g., global max pooling as a method to transform a tensor of the shape (b, c, x, y) with c input features per data point to a tensor of the shape (b, c):
