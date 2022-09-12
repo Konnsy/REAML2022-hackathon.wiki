@@ -69,6 +69,6 @@ Below you can find examples to measure the time it takes to compute torch calcul
 `print(prof.key_averages().table(sort_by="self_cpu_memory_usage", row_limit=10))`
 
 
-# Caching files in order to avoid unnecessary calculations
+## Caching files in order to avoid unnecessary calculations
 Remember to delete old cache files when you change your input data.
 An example of writing preprocessed data to a cache and extracting a random example can be seen in [cache_example.py](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/code_snippets/cache_example.py)
