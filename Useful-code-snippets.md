@@ -46,13 +46,13 @@ Below you can find examples to measure the time it takes to compute torch calcul
 ### Example to measure the used memory
 `import torch`\
 `import torchvision.models as models`\
-`from torch.profiler import profile, record_function, ProfilerActivity`\
+`from torch.profiler import profile, record_function, ProfilerActivity`
 
 `model = nn.Sequential(nn.Conv2d(10, 128, 3), nn.Conv2d(128, 1, 3))`\
-`inputs = torch.randn(1, 10, 256, 256)`\
+`inputs = torch.randn(1, 10, 256, 256)`
 
 `with profile(activities=[ProfilerActivity.CPU],`\
 `             profile_memory=True, record_shapes=True) as prof:`\
-`    result = model(inputs)`\
+`    result = model(inputs)`
 
 `print(prof.key_averages().table(sort_by="self_cpu_memory_usage", row_limit=10))`
