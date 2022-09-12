@@ -4,7 +4,7 @@ Depending on how your approach is designed, your own GPU or CPU will be sufficie
 You can access the code in https://colab.research.google.com/drive/11MVhsk07QDCtFH5yhQLxUEV1qS1q9ELc?usp=sharing
 At first, add the file to your account in order to make it persistable.
 
-An alternative can be found at [colab_example.ipynb](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/additional_resources/colab_example.ipynb)
+An alternative way can be found at [colab_example.ipynb](https://github.com/Konnsy/REAML2022-hackathon/blob/main/provided_code/additional_resources/colab_example.ipynb)
 
 **When using Colab**\
 Make sure that GPU usage is set.
