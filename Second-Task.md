@@ -1,6 +1,6 @@
 Although a binary classification is a good start, determining concentrations offers advantages. 
 
-# Challenge
+## Challenge
 This task is about much more than just classifying an image. However, the experience you gained in the first task will help you with this one.
 You receive datasets recorded from samples that were either containing no particles, particles of one physical size or mixtures of multiple physical sizes. Therefore, your system should be able to detect particles with different visibilities.
 
