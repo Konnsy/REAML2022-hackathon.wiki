@@ -8,7 +8,7 @@ Below you can see a possible detection pipeline which contains different steps w
 ![Task2_pipeline_image](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/Task2_pipeline.png)
 
 After the temporal preprocessing, a segmentation and detection of the segmented blobs take place.
-The single blob positions are stored for each frame individually and connected with those from previous or following frames, if there is a spatial overlap between them. The structure, which holds the positional and temporal information on overlapping blobs, is from now on called a trace.
+The single blob positions are stored for each frame individually and connected with those from previous or following frames if there is a spatial overlap between them. The structure, which holds the positional and temporal information on overlapping blobs, is from now on called a trace.
 The trace filter then sorts out traces that do not fulfil certain criteria, e.g., blobs that appear only for a very short time or do not contain the characteristic shape of particle time series. Some traces can therefore be removed when they are discovered to be falsely classified.
 
 Feel free to deviate from this pipeline, where it makes sense to you. You may also create a completely different approach with a more accurate or faster detection system. Just make sure to be able to predict a number of particles from a given path containing a dataset.
