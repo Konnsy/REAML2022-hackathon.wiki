@@ -6,7 +6,7 @@ can be accomplished.
 You can follow the existing path, trying to implement the most effective or
 most efficient models in the given pipeline, or creatively develop a completely new
 approach. 
-Some challenges such as low availability and imperfect training data, which regularly occurs in real applications
+Some challenges such as low availability and imperfect training data, which regularly occur in real applications
 and imaging artifacts, will require additional thoughts on possible problems and solutions. 
 In addition to that, for the given system, resource constraints also apply and must be considered explicitly in one of the tasks.
 
