@@ -1,6 +1,6 @@
 # Goal of the Hackathon
 The goal of this hackathon, besides having a good time (of course), is to learn something about the
-Analysis of natural data in a practical application. 
+analysis of natural data in a practical application. 
 You will be provided with sensor recordings and a code framework that shows how an analysis pipeline for detecting nanoparticles in liquid samples
 can be accomplished. 
 You can follow the existing path, trying to implement the most effective or
