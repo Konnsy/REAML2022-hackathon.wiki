@@ -37,7 +37,7 @@ Further explanations of the data characteristics:
 ## Helpful information for all tasks
 There are several things to keep in mind in all tasks.
 
-* Beware of Model overfitting. There is relatively little training data, as is unfortunately often the case in medical applications.
+* Beware of overfitting. There is relatively little training data, as is unfortunately often the case in medical applications.
 * As with all sensor applications, disturbances will occur. See [natural imaging data and artifacts](https://github.com/Konnsy/REAML2022-hackathon/wiki/Natural-Imaging-Data-and-Artifacts) for more information on this topic.
 * You should respect and follow the syntax specifications of the individual tasks.
 * You do not necessarily have to use machine learning approaches. You could replace those parts with different types of methods if they seem more promising.
