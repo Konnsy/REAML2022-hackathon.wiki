@@ -24,6 +24,5 @@ This can save some time and can help you in the development process.
 You can test your code on some of these devices on site. Use them to check if your approach is able to be executed on them. As well as, evaluating assumptions about the speed of operations and of your overall system in the development process. If you want to adapt the system to your need, please ask before doing so.
 
 ### Scoring
-TODO
-
-Make sure that your model has an accuracy of above X% on average for the validation sets given in task 2. Under this condition we will determine the fastest solution on site.
+We will measure execution times on a test set directly on the used device.
+Make sure that your model has an accuracy of above the given threshold for the validation sets given in task 2. Under this condition we will determine the fastest solution on site.
