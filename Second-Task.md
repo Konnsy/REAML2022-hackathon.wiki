@@ -29,7 +29,7 @@ The results of your system are the most important aspect, but also consider the 
 So, it makes sense to use resources efficiently already now, and keeping the next task in mind during development.
 
 **Where to find the available datasets**\
-[https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4](https://tu-dortmund.sciebo.de/s/EW5U8lRvjwo0JH4)\
+Link coming soon\
 Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change. 
 Here also you are free to use the sets in the way you like: you decide about the split into training, validation and test sets. We recommend to start with training one or few sets in order to explore a sufficient model before training it with more data.
 
