@@ -7,5 +7,4 @@
 ## [Useful Code Snippets](Useful-code-snippets)
 ## [Libraries](Libraries)
 ## [Increasing Training Resources](Increasing-Training-Resources)
-## [Submissions](Submissions)
 ## [Problems and Questions](Problems-and-Questions)
