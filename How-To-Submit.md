@@ -23,12 +23,12 @@
 
 ### Submission format of "test_results.txt" for task 1
 Please submit a file where each line contains an entry
-<more pos. than neg. cases (bool)>, <positive cases (int)>, <negative cases(int)>, <dataset name>
+<final result (bool)>, <positive cases (int)>, <negative cases(int)>, <dataset name>
 
 An example would be\
-"False, 23, 123,  test_set_B\
- True, 45, 2,  test_set_F"\
-for two test sets "test_set_B" and "test_set_F"
+"False, 23, 123, test_set_B\
+ True, 45, 2, test_set_F"\
+for two test sets "test_set_B" and "test_set_F" where the "final result"/first column is True if and only if there are more positive than negative cases.
 
 ### Submission format of "test_results.txt" for task 2
 Please submit a file where each line contains an entry
