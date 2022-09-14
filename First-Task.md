@@ -22,7 +22,7 @@ In [task1_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/pr
 Try to define a good network and fitting meta parameters. Data augmentation could also be helpful. The dataset in raw_dataset.py must remain the same in order to preserve comparability (including the given window size of 60 frames). Keep the test method at the end unchanged so that you can evaluate new, previously unknown datasets and submit your results.
 
 **Restrictions**\
-Please make sure to use no more than 6GB VRAM and 8GB RAM.
+Please make sure to use no more than 6GB VRAM and 8GB RAM (you may use more while training).
 
 **How to obtain the datasets**\
 In [https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao](https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao) you can find positive and negative example images for the binary classification task.
