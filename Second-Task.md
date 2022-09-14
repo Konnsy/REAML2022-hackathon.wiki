@@ -22,7 +22,7 @@ In [task2_code_frame](https://github.com/Konnsy/REAML2022-hackathon/tree/main/pr
 Make sure that test analysis at the end of the code works so that you can produce results for your submission when we give you previously unknown test data sets.
 
 **Restrictions**\
-Make sure to use no more than 6GB VRAM and 8GB RAM while testing (training may require more).
+Make sure to use no more than 6GB VRAM and 8GB RAM while testing (you may use more while training).
 
 **Efficient use of resources**\
 The results of your system are the most important aspect, but also consider the resource consumption of your approach. Task 3 will be built on this task and requires a system that is executable on the Odroid N2+, an [embedded device](https://github.com/Konnsy/REAML2022-hackathon/wiki/Execution-on-emdedded-devices) with limited resources.
