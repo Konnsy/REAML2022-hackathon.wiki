@@ -19,4 +19,26 @@
 * If you want to be safe: show us the used device and we copy its SD card to have an exact copy of the system
 
 
+## Submission formats
+
+### Submission format of "test_results.txt" for task 1
+Please submit a file where each line contains an entry
+<more pos. than neg. cases (bool)>, <positive cases (int)>, <negative cases(int)>, <dataset name>
+
+An example would be\
+"False, 23, 123,  test_set_B\
+ True, 45, 2,  test_set_F"\
+for two test sets "test_set_B" and "test_set_F"
+
+### Submission format of "test_results.txt" for task 2
+Please submit a file where each line contains an entry
+<number of particles (int)>, <dataset name>, <time to compute in seconds (float)>
+ 
+An example would be\
+"123, test_set_C, 78.4\
+  0, test_set_E, 87.5"\
+for two test sets " test_set_C" and " test_set_E"
+
+Try to keep your models explainable so that a plausibility check is possible for your submission.
+
 
