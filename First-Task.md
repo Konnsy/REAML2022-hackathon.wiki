@@ -27,6 +27,8 @@ Please make sure to use no more than 6GB VRAM and 8GB RAM (you may use more whil
 **How to obtain the datasets**\
 In [https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao](https://tu-dortmund.sciebo.de/s/Fr899VLesLbj6Ao) you can find positive and negative example images for the binary classification task.
 
+In [https://tu-dortmund.sciebo.de/s/gFTWpCBcamJxFhC](https://tu-dortmund.sciebo.de/s/gFTWpCBcamJxFhC) also visualizations (preprocessed files) are available for the training and validation sets. This way, you can view them easier - without producing the visualizations yourself - but be aware that those are preprocessed in a different way than in the frame code. Don't use those to train your model.
+
 **Scoring**
 All submissions will be evaluated on previously unknown datasets. 
 To score the predictions we will calculate the accuracy (tp / (tp + fn) + tn / (tn + fp)) * 0.5 that gives the share of correct positive and negative examples classified correctly (normalized by the total counts).
