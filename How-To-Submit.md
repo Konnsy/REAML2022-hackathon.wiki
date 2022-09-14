@@ -6,6 +6,10 @@
 * You may submit multiple times, but make sure to specify the new submission time.
 * Mark your final submission with "_final" when you know you are done with a task.
 
+### Pay attention to the time limits
+* Submission of the first task before 17:00
+* Submission of the second task before 20:00
+* Submission of the third task before 22:00
 
 ## Submission for Task 1:
 * Your system has to predict a confidence score (<0.5: only background, >0.5: particle) for each given block of raw images.
@@ -42,7 +46,3 @@ for two test sets " test_set_C" and " test_set_E"
 Try to keep your models explainable so that a plausibility check is possible for your submission.
 
 
-### Pay attention to the time limits
-* Submission of the first task before 17:00
-* Submission of the second task before 20:00
-* Submission of the third task before 22:00
