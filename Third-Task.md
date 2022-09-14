@@ -25,4 +25,4 @@ You can test your code on some of these devices on site. Use them to check if yo
 
 ### Scoring
 We will measure execution times on a test set directly on the used device.
-Make sure that your model has an accuracy of above the given threshold for the validation sets given in task 2.
+Make sure that your model has an accuracy of above 50% for the validation sets given in task 2.
