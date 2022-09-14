@@ -4,7 +4,7 @@
 * A submission must be packed into in a .zip file (no loose files).
 * Give the files that you want to submit unique names (name of your team or team members and time of submission).
 * You may submit multiple times, but make sure to specify the new submission time.
-* Mark your final submission with "_final" when you know you are done with a task.
+* Mark your final submission with "_final" when you know you are done with a task and have multiple submissions.
 
 ### Pay attention to the time limits
 * Finish the first task before 17:00
