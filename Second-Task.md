@@ -33,7 +33,7 @@ So, it makes sense to use resources efficiently already now, and keeping the nex
 Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change. The particles dataset class in the frame code will do this job for you.
 
 If you want to use the preprocessed files directly (instead of the given preprocessing on the fly or just for a better visualization) you can download them at [https://tu-dortmund.sciebo.de/s/TEBj972tO1TnJ6D](https://tu-dortmund.sciebo.de/s/TEBj972tO1TnJ6D).
-**But be aware that the window size of 100 must also be matched in the particles dataset by giving the window size of 100 as an input (standard is 60)!**
+**But be aware that the window size of 100 must also be matched in the particles dataset by giving the window size of 100 as input (standard is 60)!**
 
 **Scoring**\
 Your system will be evaluated on previously unknown datasets and has to predict the number of particles that can found starting from the raw data.
