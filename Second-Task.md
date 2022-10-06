@@ -32,6 +32,8 @@ So, it makes sense to use resources efficiently already now, and keeping the nex
 [https://tu-dortmund.sciebo.de/s/rTpNvzQBefsC1XS](https://tu-dortmund.sciebo.de/s/rTpNvzQBefsC1XS)\
 Please note that the annotations were made manually on preprocessed images that were calculated with a block size of 100 raw images. If you use other sizes, the number of frames on which particles are visible will change. The particles dataset class in the frame code will do this job for you.
 
+If you want to use the preprocessed files directly (instead of the given preprocessing on the fly or just for a better visualization) you can download them at [https://tu-dortmund.sciebo.de/s/TEBj972tO1TnJ6D](https://tu-dortmund.sciebo.de/s/TEBj972tO1TnJ6D).
+
 **Scoring**\
 Your system will be evaluated on previously unknown datasets and has to predict the number of particles that can found starting from the raw data.
 With a known number of particles and your predicted number, we calculate the difference\
