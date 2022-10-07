@@ -19,3 +19,6 @@ The detector is basically calling the blob detector from the open cv library. Th
 
 ### Results
 Having trained the model for 15 epochs, an accuracy of around 70% is achieved on validation and test data.
+
+Visualizations of example detection (like those in the images below) can be found at [https://tu-dortmund.sciebo.de/s/8VoNUFZQU5o1bHA](https://tu-dortmund.sciebo.de/s/8VoNUFZQU5o1bHA).
+![](https://github.com/Konnsy/REAML2022-hackathon/blob/main/wiki/figures/results_visualiztation_examples.png)
