@@ -1,3 +1,8 @@
+## Test data sets
+* Task 2 raw: https://tu-dortmund.sciebo.de/s/Pe2sD5a8bM1RhFX
+* Task 2 preprocessed: https://tu-dortmund.sciebo.de/s/VSC3Fq4xlhS5otQ
+
+
 ## Example for Task 1
 If you want to see how Task 1 can be solved, have a look at the [example code](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task1_example_solution_code) for Task 1.
 You can also load the [trained model](https://github.com/Konnsy/REAML2022-hackathon/tree/main/provided_code/task1_example_solution_results) to use the given solution without training yourself.
