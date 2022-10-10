@@ -1,6 +1,6 @@
 ## Test data sets
-* Task 2 raw: https://tu-dortmund.sciebo.de/s/Pe2sD5a8bM1RhFX
-* Task 2 preprocessed: https://tu-dortmund.sciebo.de/s/VSC3Fq4xlhS5otQ
+* Test sets for task 2 (raw files): https://tu-dortmund.sciebo.de/s/Pe2sD5a8bM1RhFX
+* Test sets for task 2 (preprocessed files): https://tu-dortmund.sciebo.de/s/VSC3Fq4xlhS5otQ
 
 
 ## Example for Task 1
